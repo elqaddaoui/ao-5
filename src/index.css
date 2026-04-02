@@ -1,0 +1,76 @@
+@import "tailwindcss";
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(139, 92, 246, 0.3);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(139, 92, 246, 0.5);
+}
+
+/* Hide scrollbar for quick suggestions */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Smooth transitions */
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Custom font */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #0f0a1a;
+}
+
+/* Animation for bouncing dots */
+@keyframes bounce {
+  0%, 80%, 100% {
+    transform: scale(0);
+  }
+  40% {
+    transform: scale(1);
+  }
+}
+
+/* Prose overrides for dark mode */
+.prose strong {
+  color: #c4b5fd;
+}
+
+.prose em {
+  color: #a78bfa;
+}
+
+.prose h1, .prose h2, .prose h3 {
+  color: white;
+}
+
+.prose p {
+  color: rgba(196, 181, 253, 0.7);
+}
+
+.prose li {
+  color: rgba(196, 181, 253, 0.7);
+}
+
+/* Textarea auto-resize fix */
+textarea {
+  field-sizing: content;
+}
